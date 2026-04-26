@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Language Interpreter - Bridge Communication Gaps</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 1. HERO SECTION -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Instant Sign Language Communication</h1>
+            <p class="hero-subtitle">Turn typed words into real sign language performed by a friendly 3D character</p>
+            <button class="cta-button" onclick="scrollToDemo()">Try It Now</button>
+        </div>
+    </header>
+
+    <!-- 2. PROBLEM STATEMENT -->
+    <section class="problem-section">
+        <div class="container">
+            <h2>Breaking Communication Barriers</h2>
+            <p>Millions of people use sign language, but most hearing people don't know how to sign. This creates barriers in healthcare, education, and everyday interactions.</p>
+        </div>
+    </section>
+
+    <!-- 3. HOW IT WORKS -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2>How It Works</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Type Your Message</h3>
+                    <p>Enter the words you want to communicate</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Watch the Sign</h3>
+                    <p>Our 3D character performs the sign language</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Communicate</h3>
+                    <p>Clear understanding without language barriers</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. INTERACTIVE DEMO -->
+    <section class="demo-section" id="demo">
+        <div class="container">
+            <h2>Try It Yourself</h2>
+            <p>Type a word and see the sign language animation</p>
+            
+            <!-- Text Input Area -->
+            <div class="input-container">
+                <input type="text" id="text-input" placeholder="Type words like: hello, thank you, please..." />
+                <button id="translate-btn">Show Sign</button>
+            </div>
+
+            <!-- Status Display -->
+            <div id="status" class="status-display">Ready to sign...</div>
+
+            <!-- Three.js Container -->
+            <div id="threejs-container">
+                <div id="loading">
+                    <div class="spinner"></div>
+                    <p>Loading character and animations...</p>
+                </div>
+            </div>
+
+            <!-- Quick Action Buttons -->
+            <div class="quick-actions">
+                <button class="quick-btn" data-word="hello">👋 Hello</button>
+                <button class="quick-btn" data-word="thank you">🙏 Thank You</button>
+                <button class="quick-btn" data-word="please">✨ Please</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. USE CASES -->
+    <section class="use-cases">
+        <div class="container">
+            <h2>Where It Makes a Difference</h2>
+            <div class="use-case-grid">
+                <div class="use-case">
+                    <h3>🏥 Healthcare</h3>
+                    <p>Doctors and nurses communicating with Deaf patients</p>
+                </div>
+                <div class="use-case">
+                    <h3>🏫 Education</h3>
+                    <p>Teachers including Deaf students in classroom activities</p>
+                </div>
+                <div class="use-case">
+                    <h3>🛍️ Retail</h3>
+                    <p>Store clerks assisting Deaf customers</p>
+                </div>
+                <div class="use-case">
+                    <h3>👨‍👩‍👧‍👦 Everyday Life</h3>
+                    <p>Family members learning and communicating together</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. TECHNOLOGY -->
+    <section class="technology">
+        <div class="container"> 
+            <h2>Built with Modern Web Technology</h2>
+            <div class="tech-stack">
+                <div class="tech-item">
+                    <h3>Three.js</h3>
+                    <p>3D graphics and animation</p>
+                </div>   
+                <div class="tech-item">
+                    <h3>WebGL</h3>
+                    <p>Hardware-accelerated rendering</p>
+                </div>
+                <div class="tech-item">
+                    <h3>JavaScript</h3>
+                    <p>Interactive web functionality</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Sign Language Interpreter. Making communication accessible to everyone.</p>
+        </div>
+    </footer>
+
+    <!-- Three.js Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    
+    <!-- Main Script -->
+    <script src="script.js"></script>
+</body>
+</html>
+   
